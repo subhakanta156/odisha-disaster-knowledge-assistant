@@ -9,7 +9,7 @@ This project builds a **Retrieval-Augmented Generation (RAG) based chatbot** tha
 ---
 
 ## ✨ Features
--  Handles **132 PDFs** and **12 text files** (OSDMA, IMD, NDMA, research papers).  
+-  Handles **132 PDFs** and **15 text files** (OSDMA, IMD, NDMA, research papers).  
 -  **Preprocessing pipeline**: PDF/text extraction, cleaning, normalization, chunking.  
 - **Embeddings** with `sentence-transformers/all-MiniLM-L6-v2`.  
 -  **FAISS Vector Database** for fast and efficient retrieval.  
@@ -105,6 +105,7 @@ The system retrieves relevant chunks from reports and generates reliable, struct
 MSc AI & ML @ IIIT Lucknow  
 
 Passionate about AI/ML, Data Engineering  
+
 
 
 
