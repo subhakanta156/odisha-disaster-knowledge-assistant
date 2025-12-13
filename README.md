@@ -1,7 +1,7 @@
 # 🌀 Odisha Disaster Management RAG Chatbot
 
 ## 📌 Overview
-Odisha faces recurring disasters every year such as **floods, cyclones, and droughts**.  
+Odisha faces recurring disasters every year such as **floods, cyclones, droughts, and  heat waves **.  
 While the state has a strong disaster management authority (OSDMA), information is often scattered across reports, research papers, and government documents.  
 
 This project builds a **Retrieval-Augmented Generation (RAG) based chatbot** that provides citizens, researchers, and policymakers with **clear, reliable, and contextual answers** related to Odisha’s disaster management practices.
@@ -105,5 +105,6 @@ The system retrieves relevant chunks from reports and generates reliable, struct
 MSc AI & ML @ IIIT Lucknow  
 
 Passionate about AI/ML, Data Engineering  
+
 
 
